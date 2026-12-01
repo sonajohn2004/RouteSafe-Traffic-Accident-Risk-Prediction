@@ -1,0 +1,9 @@
+Django==5.1.5
+pandas
+numpy
+joblib
+requests
+folium
+polyline
+scikit-learn
+python-dotenv
